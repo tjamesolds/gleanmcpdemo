@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lattice — Evidence Based Updates</title>
+<!-- Lattice nest mark as a 64x64 transparent PNG data URI. Inline so the
+     file stays self-contained with no external requests; the wide mark is
+     centred on a square canvas so browsers never squash it. -->
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   DESIGN TOKENS — read directly from the Evidence Based Reviews Figma file
+   (get_variable_defs on node 1:4259). Do not invent values here; if a new
+   colour is needed, pull it from the file first.
+   ========================================================================== */
+:root{
+  /* text */
+  --text-primary:#1b1f3a;
+  --text-secondary:#495073;
+  --text-placeholder:#5e6d96;
+  --text-white:#ffffff;
+  --text-success:#088075;
+  --text-attention:#b65a14;
+
+  /* icon */
+  --icon-default:#495073;
+  --icon-light:#5e6d96;
+  --icon-disabled:#7d8cb0;
+  --icon-accent:#6d44ef;
+
+  /* borders + surfaces */
+  --borders-lightest:#dbe2ee;
+  --borders-light:#c4cee1;
+  --borders-default:#a4b1cd;
+  --borders-success-light:#4fc8b4;
+  --background-success:#e6faf3;
+  --indigo-50:#f1f0ff;
+  --indigo-100:#dddefe;
+  --sand-200:#ebe7e1;
+  --sand-400:#d4cec4;
+  --shadow-200:#1b1f3a29;
+
+  /* accent */
+  --accent-500:#6d44ef;
+
+  /* ---------------------------------------------------------------------
+     UNVERIFIED — not present in the Figma variable set.
+     These are hover states, washes and gradient stops that the variable dump
+     did not expose. I eyeballed them from the Reviews screenshots. Every one
+     is a candidate for correction; none should be treated as canon.
+     To fix properly: run get_design_context on nodes 1:4322 (a question card)
+     and 1:4269 (the page header) and replace these with the real values.
+     --------------------------------------------------------------------- */
+  --sand-wash:#faf8f5;        /* page header background */
+  --wash-hover:#f7f8fb;       /* button + rail row hover */
+  --wash-icon-hover:#f2f4f8;  /* icon button hover */
+  --wash-logo:#f4f6fa;        /* connector logo tile */
+  --wash-card:#fcfdff;        /* connected connector row */
+  --ev-grad-top:#f8fbff;      /* evidence panel gradient */
+  --ev-grad-bot:#eff4fc;
+  --callout-grad-top:#f7f5ff; /* AI callout gradient */
+  --sk-highlight:#eef2f8;     /* skeleton shimmer sweep */
+  --ai-border-blue:#4d8fe8;   /* AI card border gradient, blue end */
+  --avatar-orange:#e2703a;    /* "TO" initials avatar */
+  --sand-panel:#fdf9f2;       /* "How are you feeling" panel */
+  --seg-inactive:#f4f8fd;     /* visibility toggle, unselected */
+  --seg-active-bg:#fcf3dc;    /* visibility toggle, Private selected */
+  --seg-active-border:#e3c684;
+  --seg-active-text:#7a5a12;
+  --mood-selected:#d5f0e8;    /* pale teal disc behind the chosen emoji */
+  --chip-good:#e2f9f1;        /* MEASURED from a "good" row */
+  --chip-neutral:#f9f2c5;     /* MEASURED from a "neutral" row */
+  --chip-poor:#fdeacf;        /* extrapolated — no screenshot of a poor row */
+  --chip-awful:#fbdcd8;       /* extrapolated — no screenshot of an awful row */
+  --row-hover:#fafbfd;        /* team-updates table row hover */
+
+  /* spacing scale: sp05/small=4, sp1/medium=8, +16 step */
+  --sp05:4px; --sp1:8px; --sp2:16px; --sp3:24px; --sp4:32px;
+
+  /* geometry, from the 1600x900 source frame */
+  --frame-w:1600px;
+  --topbar-h:77px;
+  --content-w:1020px;
+  --rail-w:240px;
+  --rail-x:38px;
+
+  /* Gap between the frame's inner edge and the centred content column.
+     (1600 - 2*38 - 1020) / 2 = 252px. Page-header actions use this to line up
+     with the right edge of the cards instead of the far edge of the frame. */
+  --content-inset:calc((var(--frame-w) - (2 * var(--rail-x)) - var(--content-w)) / 2);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  color:var(--text-primary);
+  background:#fff;
+  -webkit-font-smoothing:antialiased;
+  font-size:16px;
+  line-height:24px;
+  /* The source frame is 1600 wide and the rail/content offsets (38 / 290) are
+     absolute. Below 1600 the rail would collide with the content column, so we
+     scroll rather than reflow — this keeps the layout pixel-true to Figma. */
+  min-width:1600px;
+}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+a{color:inherit;text-decoration:none}
+svg{display:block;flex:none}
+/* Real brand artwork, un-matted from the supplied PNGs to true alpha. */
+.brand-logo{width:22px;height:22px;object-fit:contain;display:block;flex:none}
+.src-logo{width:15px;height:15px;object-fit:contain;display:block;flex:none}
+
+/* ============================ TOP BAR (Global Nav, 1600x77) ============== */
+.topbar{
+  height:var(--topbar-h);
+  background:#fff;
+  border-bottom:1px solid var(--borders-lightest);
+  display:flex;align-items:center;
+  padding:0 19px;
+  position:sticky;top:0;z-index:60;
+}
+.tb-left{display:flex;align-items:center;gap:20px;flex:none}
+.navbtn{
+  width:38px;height:38px;border:1px solid var(--borders-light);border-radius:8px;
+  display:flex;align-items:center;justify-content:center;color:var(--icon-default);
+}
+.navbtn:hover{background:var(--indigo-50);border-color:var(--borders-default)}
+.wordmark{display:flex;align-items:center;gap:9px}
+.lattice-mark{width:36px;height:20px;display:block;flex:none}
+.wordmark .wm-text{font-size:21px;font-weight:700;letter-spacing:-.3px}
+
+.tb-mid{flex:1;display:flex;justify-content:center}
+.search{
+  width:428px;height:48px;
+  border:1px solid var(--borders-light);border-radius:24px;
+  display:flex;align-items:center;gap:10px;padding:0 8px 0 19px;
+  color:var(--text-placeholder);font-size:16px;
+}
+.search:hover{border-color:var(--borders-default)}
+.search .sp{flex:1}
+.askai{
+  height:34px;border-radius:17px;border:1px solid var(--indigo-100);
+  background:var(--indigo-50);color:var(--accent-500);
+  font-size:14px;font-weight:600;display:flex;align-items:center;gap:6px;padding:0 14px;
+}
+
+/* Measured from the supplied crop: 116x32 frame, 6px radius, borders.default
+   stroke, 11/16 padding, 15px semibold label, 7x5 filled caret.
+   min-width + space-between reproduces the wider internal gaps on the shorter
+   "Tim" label without hardcoding two different widths. */
+.tb-right{display:flex;align-items:center;gap:8px;flex:none}
+.chip-btn{
+  height:32px;min-width:116px;
+  border:1px solid var(--borders-default);border-radius:6px;
+  display:flex;align-items:center;justify-content:space-between;gap:9px;
+  padding:0 16px 0 11px;
+  font-size:15px;font-weight:600;color:var(--text-primary);
+}
+.chip-btn:hover{background:var(--wash-hover)}
+.chip-btn .caret{color:var(--text-primary);flex:none}
+.org-icon{flex:none;color:var(--text-primary)}
+.avatar-photo{width:20px;height:20px;border-radius:5px;object-fit:cover;flex:none}
+.avatar-init{
+  width:22px;height:22px;border-radius:50%;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  font-size:10px;font-weight:700;color:#fff;background:var(--avatar-orange);
+}
+
+/* ============================ PAGE HEADER (sand, 155 tall) =============== */
+.pagehead{
+  background:var(--sand-wash);
+  border-bottom:1px solid var(--sand-200);
+  padding:29px 0 0;
+  position:relative;
+}
+.frame{max-width:var(--frame-w);margin:0 auto;position:relative;padding:0 var(--rail-x)}
+
+.crumbs{display:flex;align-items:center;gap:6px;font-size:14px;line-height:20px;height:20px}
+.crumbs a{color:var(--text-secondary);font-weight:500}
+.crumbs a:hover{text-decoration:underline}
+.crumbs .sep{color:var(--icon-disabled);display:flex}
+.crumbs .cur{color:var(--text-primary);font-weight:600}
+
+/* padding-right pulls the right-hand action (Download CSV) in to the content
+   column's right edge; the title stays put on the left, aligned with the rail
+   and the breadcrumbs. */
+.pagetitle-row{
+  display:flex;align-items:flex-start;justify-content:space-between;
+  margin-top:14px;padding-right:var(--content-inset);
+}
+/* The team view's table fills the frame, so its right edge is the frame's inner
+   edge — the content-column inset would leave the action floating 252px short. */
+.pagetitle-row.wide{padding-right:0}
+.pagetitle{font-size:28px;line-height:34px;font-weight:700;letter-spacing:-.4px}
+.pagesub{font-size:16px;line-height:24px;color:var(--text-secondary);margin-top:2px}
+
+.tabs{display:flex;gap:26px;margin-top:20px}
+.tab{
+  font-size:15px;font-weight:600;color:var(--text-secondary);
+  padding-bottom:11px;border-bottom:2px solid transparent;
+}
+.tab:hover{color:var(--text-primary)}
+.tab.on{color:var(--accent-500);border-bottom-color:var(--accent-500)}
+
+/* buttons ---------------------------------------------------------------- */
+.btn{
+  height:38px;border-radius:8px;display:inline-flex;align-items:center;gap:8px;
+  padding:0 16px;font-size:15px;font-weight:600;white-space:nowrap;
+}
+.btn-sm{height:30px;padding:0 12px;font-size:14px;border-radius:6px}
+.btn-secondary{border:1px solid var(--borders-light);background:#fff;color:var(--text-primary)}
+.btn-secondary:hover{background:var(--wash-hover);border-color:var(--borders-default)}
+.btn-primary{background:var(--accent-500);color:#fff}
+.btn-primary:hover{filter:brightness(1.07)}
+.btn-primary:disabled,.btn-ai:disabled{opacity:.55;cursor:default;filter:none}
+.btn-ai{
+  height:29px;border-radius:6px;padding:0 12px;font-size:14px;font-weight:600;
+  display:inline-flex;align-items:center;gap:7px;
+  color:var(--accent-500);background:var(--indigo-50);border:1px solid var(--indigo-100);
+}
+.btn-ai:hover{background:var(--indigo-100)}
+.btn-block{width:100%;justify-content:center}
+.linkbtn{font-size:14px;font-weight:600;color:var(--text-primary);text-decoration:underline;text-underline-offset:2px}
+.linkbtn:hover{color:var(--accent-500)}
+
+.badge{
+  height:22px;border-radius:11px;padding:0 9px;font-size:12px;font-weight:600;
+  display:inline-flex;align-items:center;gap:5px;
+  background:var(--indigo-50);color:var(--accent-500);
+}
+
+/* ============================ BODY / RAIL / CONTENT ====================== */
+.body-area{padding:40px 0 96px;position:relative;min-height:520px}
+
+/* Absolute inside .frame, so it tracks the centred 1600 grid rather than the
+   viewport edge. left:38 / content at 290 reproduces the Figma offsets. */
+.rail{position:absolute;left:var(--rail-x);top:0;width:var(--rail-w)}
+.rail-label{
+  font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--text-placeholder);padding:0 12px 8px;
+}
+.rail-divider{height:1px;background:var(--borders-lightest);margin:0 12px 4px}
+.rail-row{
+  height:40px;border-radius:8px;padding:0 12px;
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:15px;font-weight:500;color:var(--text-secondary);width:100%;
+}
+.rail-row:hover{background:var(--wash-hover)}
+.rail-row.on{background:var(--indigo-50);color:var(--accent-500);font-weight:600}
+.rail-row .meta{font-size:13px;color:var(--icon-disabled)}
+.rail-row .meta.emoji{font-size:16px;line-height:1}
+.rail-row.on .meta{color:var(--accent-500)}
+.rail-more{padding:10px 12px 0}
+.rail-more span{font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+.content{width:var(--content-w);margin:0 auto}
+.content-head{display:flex;align-items:center;justify-content:space-between;height:30px;margin-bottom:20px}
+.content-title{font-size:22px;line-height:30px;font-weight:700;letter-spacing:-.2px}
+.content-head-right{display:flex;align-items:center;gap:12px}
+
+/* ============================ QUESTION CARD ============================= */
+.card{
+  border:1px solid var(--borders-lightest);border-radius:12px;background:#fff;
+  padding:var(--sp3);margin-bottom:var(--sp3);
+}
+/* AI-authored card gets the accent frame seen on the Reviews screens */
+.card.ai{
+  border:1px solid transparent;
+  background:
+    linear-gradient(#fff,#fff) padding-box,
+    linear-gradient(135deg,var(--ai-border-blue),var(--accent-500)) border-box;
+  box-shadow:0 1px 2px var(--shadow-200);
+}
+.card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;min-height:30px}
+.card-q{font-size:18px;line-height:28px;font-weight:600;letter-spacing:-.1px}
+.card-head-right{display:flex;align-items:center;gap:10px;flex:none;padding-top:2px}
+.iconbtn{width:22px;height:22px;display:flex;align-items:center;justify-content:center;color:var(--icon-light);border-radius:4px}
+.iconbtn:hover{background:var(--wash-icon-hover);color:var(--icon-accent)}
+
+.card-body{margin-top:18px}
+.editor{
+  border:1px solid var(--borders-lightest);border-radius:8px;padding:18px 20px 0;
+}
+.editor.plain{border:none;padding:0}
+/* Focus treatment mirrors the `hasFocus` variant on `_TextAreaInput 🟢`. */
+.editor:focus-within{border-color:var(--accent-500);box-shadow:0 0 0 3px rgba(109,68,239,.12)}
+.editor.plain:focus-within{box-shadow:none}
+
+.prose{font-size:16px;line-height:24px;color:var(--text-primary)}
+.editable{outline:none;min-height:24px;caret-color:var(--accent-500)}
+.editable.is-empty::before{
+  content:attr(data-placeholder);color:var(--text-placeholder);
+  display:block;pointer-events:none;
+}
+[data-edit-view]{cursor:default}  /* submitted state is read-only by design */
+.prose ul{list-style:none;padding:0}
+.prose > ul > li{position:relative;padding-left:18px;margin-bottom:8px}
+.prose > ul > li::before{
+  content:"";position:absolute;left:4px;top:10px;width:5px;height:5px;border-radius:50%;
+  background:var(--text-secondary);
+}
+.prose ul ul{margin-top:8px;padding-left:20px}
+.prose ul ul li{position:relative;padding-left:18px;margin-bottom:6px;color:var(--text-secondary)}
+.prose ul ul li::before{
+  content:"";position:absolute;left:4px;top:10px;width:5px;height:5px;border-radius:50%;
+  border:1.5px solid var(--text-secondary);background:transparent;box-sizing:border-box;
+}
+.prose .lead{margin-bottom:8px}
+.placeholder-line{font-size:16px;line-height:24px;color:var(--text-placeholder)}
+
+/* ticket chip — the literal expression of "evidence based". Do not downgrade
+   these to plain text; they are the whole point of the screen. */
+.tix{
+  font-weight:600;color:var(--accent-500);text-decoration:underline;
+  text-underline-offset:2px;text-decoration-thickness:1px;
+}
+.tix:hover{background:var(--indigo-50);border-radius:3px}
+
+/* RTE toolbar */
+.rte{display:flex;align-items:center;justify-content:space-between;padding:14px 0 16px;margin-top:4px}
+.rte-tools{display:flex;align-items:center;gap:2px;color:var(--icon-default)}
+.rte-tools button{width:26px;height:26px;display:flex;align-items:center;justify-content:center;border-radius:4px}
+.rte-tools button:hover{background:var(--wash-icon-hover);color:var(--text-primary)}
+.rte-tools button.on{background:var(--indigo-50);color:var(--accent-500)}
+.rte-div{width:1px;height:16px;background:var(--borders-lightest);margin:0 6px}
+
+/* skeleton (drafting state) */
+.sk{height:12px;border-radius:4px;background:var(--borders-lightest);margin-bottom:12px;
+  background-image:linear-gradient(90deg,var(--borders-lightest) 0%,var(--sk-highlight) 50%,var(--borders-lightest) 100%);
+  background-size:200% 100%;animation:shimmer 1.25s ease-in-out infinite}
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+
+/* AI callout on the not-connected screen (previously piggybacked on the
+   now-removed .evidence styles). */
+.callout{
+  margin-top:20px;padding:16px;border-radius:8px;
+  border:1px solid var(--indigo-100);
+  background:linear-gradient(180deg,var(--callout-grad-top) 0%,var(--indigo-50) 100%);
+}
+
+/* ============================ SENTIMENT + FOOTER ======================== */
+.mood-head{font-size:22px;line-height:30px;font-weight:700;letter-spacing:-.2px;margin:44px 0 16px}
+.mood-panel{background:var(--sand-panel);border-radius:12px;padding:34px 32px 26px}
+.mood-row{display:grid;grid-template-columns:repeat(5,1fr)}
+/* The selected state is a large pale-teal disc behind the emoji — taken from
+   the manager-review screenshot, replacing the white card I had guessed at. */
+.mood{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:9px;width:104px;height:104px;margin:0 auto;border-radius:50%;
+}
+.mood:not(:disabled):hover{background:rgba(255,255,255,.66)}
+.mood.on{background:var(--mood-selected)}
+.mood:disabled{cursor:default}
+.mood-e{font-size:26px;line-height:30px}
+.mood-l{font-size:15px;font-weight:600;color:var(--text-primary)}
+.mood-more{display:flex;justify-content:center;margin-top:26px}
+
+.footer-div{height:1px;background:var(--borders-lightest);margin:56px 0 24px}
+.footer-bar{display:flex;align-items:center;justify-content:space-between;padding-bottom:8px}
+.footer-left{display:flex;align-items:center;gap:12px}
+.seg{display:flex;border:1px solid var(--borders-light);border-radius:8px;overflow:hidden}
+.seg-btn{
+  height:38px;padding:0 18px;font-size:15px;font-weight:600;
+  background:var(--seg-inactive);color:var(--text-secondary);
+  display:flex;align-items:center;gap:7px;
+}
+.seg-btn + .seg-btn{border-left:1px solid var(--borders-light)}
+.seg-btn:hover{filter:brightness(.985)}
+.seg-btn[data-vis="public"].on{background:#fff;color:var(--text-primary)}
+.seg-btn[data-vis="private"].on{
+  background:var(--seg-active-bg);color:var(--seg-active-text);
+  box-shadow:inset 0 0 0 1px var(--seg-active-border);
+}
+.save-ind{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--text-secondary)}
+.save-ind.saving{color:var(--text-placeholder)}
+.shared-note{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--text-success)}
+
+/* success banner + toast */
+.banner{
+  border:1px solid var(--borders-success-light);background:var(--background-success);
+  border-radius:12px;padding:18px 20px;display:flex;align-items:center;gap:12px;
+}
+.banner .bt{font-size:15px;line-height:22px;color:var(--text-success);font-weight:600}
+.banner .bs{font-size:15px;line-height:22px;color:var(--text-success);font-weight:400}
+.toast{
+  position:fixed;right:28px;bottom:96px;z-index:80;
+  background:var(--text-primary);color:#fff;border-radius:10px;
+  padding:14px 18px;font-size:15px;font-weight:600;
+  display:flex;align-items:center;gap:10px;
+  box-shadow:0 8px 24px var(--shadow-200);
+  animation:toastin .28s cubic-bezier(.2,.8,.3,1);
+}
+@keyframes toastin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ============================ TEAM UPDATES (manager view) =============== */
+.content-wide{width:100%}
+.team-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.team-title{font-size:24px;line-height:32px;font-weight:700;letter-spacing:-.3px}
+.team-head-right{display:flex;align-items:center;gap:16px}
+.chk-inline{display:flex;align-items:center;gap:9px;font-size:15px;color:var(--text-primary)}
+
+.tbl{width:100%;border-collapse:collapse}
+.tbl th{
+  text-align:left;font-size:12px;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--text-secondary);
+  padding:0 12px 12px;border-bottom:1px solid var(--borders-lightest);
+}
+.tbl td{padding:16px 12px;border-bottom:1px solid var(--borders-lightest);font-size:16px;vertical-align:middle}
+.tbl tr:hover td{background:var(--row-hover)}
+.tbl .c-week{font-weight:500;width:210px}
+.tbl .c-mood{width:76px}
+.tbl .c-who{min-width:280px}
+.tbl .c-when{color:var(--text-secondary);font-size:15px;white-space:nowrap}
+.tbl .c-act{text-align:right;width:110px;padding-right:0}
+.who{display:flex;align-items:center;gap:11px}
+.who .nm{font-weight:600}
+.who .pr{color:var(--text-placeholder);font-size:15px}
+.avatar-round{width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none}
+.avatar-fallback{
+  width:32px;height:32px;border-radius:50%;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#fff;
+}
+.tbl-foot{display:flex;align-items:center;justify-content:space-between;margin-top:24px}
+.per-page{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--text-primary)}
+.per-page select{
+  height:38px;border:1px solid var(--borders-light);border-radius:8px;
+  padding:0 10px;font-family:inherit;font-size:15px;background:#fff;color:inherit;
+}
+.range{font-size:15px;color:var(--text-secondary)}
+/* 36px disc behind the emoji. The fill tracks the sentiment: mint measured
+   from a "good" row, pale yellow measured from a "neutral" row. poor/awful are
+   extrapolated (see the UNVERIFIED token block). */
+.mood-chip{
+  width:36px;height:36px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;font-size:19px;line-height:1;
+  background:var(--chip-neutral);
+}
+.mood-chip.m-great,.mood-chip.m-good{background:var(--chip-good)}
+.mood-chip.m-neutral{background:var(--chip-neutral)}
+.mood-chip.m-poor{background:var(--chip-poor)}
+.mood-chip.m-awful{background:var(--chip-awful)}
+
+/* Row actions are content-sized, not fixed width: "View" measured 68px and
+   "Review" 81px, both 32px tall — i.e. ~17px of horizontal padding either
+   side. Fixing the width would squash the longer label. */
+.btn-row{
+  height:32px;padding:0 17px;font-size:14px;border-radius:6px;justify-content:center;
+}
+.btn-row.btn-secondary{border-color:var(--borders-default)}
+
+/* ============================ REVIEW MODAL ============================== */
+/* Measured against the production modal in a side-by-side capture at the same
+   window size (1971x1179): 820 x 780, sitting 64px from the top. An earlier
+   set of screenshots showed 578px tall, but those were a shorter update — the
+   real modal is content-sized up to a cap, with the body scrolling inside.
+   780px is the tall case, which is what this demo's long update fills.
+
+   Compound selectors deliberately: the generic .modal and .scrim rules live
+   further down the stylesheet, so a single-class selector here would lose the
+   cascade and the modal would silently render at .modal's 589px width. */
+.modal.modal-review{
+  width:820px;height:780px;
+  max-width:calc(100vw - 80px);max-height:calc(100vh - 128px);
+  display:flex;flex-direction:column;
+}
+.scrim.scrim-review{padding-top:64px}
+.rv-head{
+  display:flex;align-items:center;gap:14px;
+  padding:20px 24px;border-bottom:1px solid var(--borders-lightest);flex:none;
+}
+.rv-head .rv-id{flex:1;min-width:0}
+.rv-name{font-size:20px;line-height:26px;font-weight:700;letter-spacing:-.2px}
+.rv-title{font-size:14px;line-height:20px;color:var(--text-secondary)}
+.rv-head-actions{display:flex;align-items:center;gap:14px;flex:none;color:var(--icon-default)}
+.rv-body{overflow-y:auto;padding:0 24px;flex:1}
+.rv-week{display:flex;align-items:center;gap:10px;padding:22px 0 4px;font-size:20px;font-weight:700}
+.rv-week svg{color:var(--icon-default)}
+.rv-section{padding:22px 0;border-bottom:1px solid var(--borders-lightest)}
+.rv-section:last-child{border-bottom:none}
+.rv-q{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:14px}
+.rv-q-text{font-size:14px;line-height:20px;font-weight:600}
+
+/* Production's modal runs at 14px/20px — noticeably tighter than the 16px/24px
+   the author-side screens inherit from the Reviews design system. Scoped to the
+   review modal so the compose screens keep their own scale. */
+.modal-review .prose{font-size:14px;line-height:20px}
+.modal-review .prose > ul{padding-left:8px}
+.modal-review .prose > ul > li{margin-bottom:6px}
+.modal-review .prose > ul > li::before{top:8px}
+.modal-review .prose ul ul{margin-top:6px}
+.modal-review .prose ul ul li{margin-bottom:5px}
+.modal-review .prose ul ul li::before{top:8px}
+.rv-agenda{
+  height:30px;border:1px solid var(--borders-light);border-radius:6px;background:#fff;
+  padding:0 12px;font-size:14px;font-weight:600;color:var(--text-primary);
+  white-space:nowrap;flex:none;
+}
+.rv-agenda:hover{background:var(--wash-hover)}
+.rv-comment{display:flex;align-items:center;gap:11px;margin-top:20px;font-size:14px;color:var(--text-placeholder)}
+.rv-comment:hover{color:var(--accent-500)}
+.rv-noanswer{
+  border:1px solid var(--borders-light);border-radius:8px;background:#fff;
+  padding:12px 14px;margin-top:18px;font-size:14px;font-style:italic;color:var(--text-placeholder);
+}
+/* Footer measured at left-pad 32, a 32px-tall primary button, and ~42px of
+   clearance below it. */
+.rv-foot{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:24px 32px 40px;border-top:1px solid var(--borders-lightest);flex:none;
+}
+.rv-foot .btn{height:32px}
+.rv-shared{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:var(--text-primary)}
+.rv-shared svg{color:var(--icon-default)}
+
+/* ============================ MODAL ==================================== */
+.scrim{
+  /* Solved from the side-by-side capture: production's scrim reads #51586d over
+     white, i.e. the text.primary token at ~75% — appreciably darker than the
+     55% I had guessed. */
+  position:fixed;inset:0;z-index:70;background:rgba(27,31,58,.75);
+  display:flex;align-items:flex-start;justify-content:center;padding-top:150px;
+  animation:fade .18s ease-out;
+}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.modal{
+  width:589px;background:#fff;border-radius:14px;
+  box-shadow:0 24px 64px rgba(27,31,58,.28);
+  animation:pop .2s cubic-bezier(.2,.8,.3,1);
+}
+@keyframes pop{from{opacity:0;transform:translateY(-8px) scale(.99)}to{opacity:1;transform:none}}
+.modal-head{
+  padding:26px 29px 0;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;
+}
+.modal-title{font-size:20px;line-height:28px;font-weight:700;letter-spacing:-.2px}
+.modal-body{padding:14px 29px 29px}
+.modal-intro{font-size:15px;line-height:22px;color:var(--text-secondary);margin-bottom:18px}
+.conn{
+  border:1px solid var(--borders-lightest);border-radius:12px;padding:20px;
+  display:flex;align-items:center;gap:16px;margin-bottom:12px;background:#fff;
+}
+.conn.done{border-color:var(--borders-light);background:var(--wash-card)}
+.conn-logo{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:var(--wash-logo);flex:none}
+.conn-name{font-size:16px;font-weight:600;width:78px;flex:none}
+.conn-status{flex:1;font-size:15px;color:var(--text-placeholder);display:flex;align-items:center;gap:9px;min-width:0}
+.conn-who{display:flex;align-items:center;gap:9px}
+.conn-who .nm{color:var(--text-primary);font-weight:500}
+.conn-who .em{color:var(--text-secondary)}
+.conn-on{display:flex;align-items:center;gap:7px;color:var(--text-success);font-weight:600}
+
+/* ============================ PROTOTYPE CONTROLS ======================== */
+/* Deliberately understated so screenshots of this file read as product, not
+   as a prototype player. Press H to hide entirely. */
+.pc{
+  position:fixed;right:20px;bottom:20px;z-index:200;
+  display:flex;align-items:center;gap:4px;
+  background:rgba(27,31,58,.92);backdrop-filter:blur(8px);
+  border-radius:10px;padding:6px;color:#fff;
+  box-shadow:0 6px 20px rgba(27,31,58,.3);
+  font-size:13px;
+}
+.pc.hidden{display:none}
+.pc button{
+  height:28px;padding:0 9px;border-radius:6px;color:#fff;font-size:13px;font-weight:600;
+  display:flex;align-items:center;gap:6px;
+}
+.pc button:hover{background:rgba(255,255,255,.16)}
+.pc .pc-pos{padding:0 8px;opacity:.75;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pc .pc-sep{width:1px;height:18px;background:rgba(255,255,255,.2);margin:0 3px}
+.pc button.on{background:var(--accent-500)}
+.pc-name{max-width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.75;padding:0 6px}
+
+/* hotspot hinting */
+body.hint [data-nav]{
+  outline:2px solid var(--accent-500);outline-offset:2px;border-radius:6px;
+  animation:pulse 1.5s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{outline-color:rgba(109,68,239,.85)}50%{outline-color:rgba(109,68,239,.25)}}
+
+[data-nav]{cursor:pointer}
+.dim{opacity:.45;pointer-events:none}
+</style>
+</head>
+<body>
+
+<div id="root"></div>
+<div id="layer"></div>
+<div class="pc" id="pc"></div>
+
+<!-- Demo copy lives in a separate, editable file. Must be a classic script:
+     fetch()/JSON and ES modules are both blocked over file://, so a plain
+     script tag is the only thing that works when opening this file directly.
+
+     ACTIVE PERSONA — swap this filename to change the demo content:
+       demo-content-engineer.js  IC engineer, deliberate signal/noise mix
+       demo-content.js           manager-of-managers, all signal -->
+<script src="demo-content-engineer.js"></script>
+
+<script>
+/* ==========================================================================
+   Lattice — Evidence Based Updates · clickable prototype
+   --------------------------------------------------------------------------
+   Built from: Figma file y9BWTRLG3gAAIScwfHXzwq (Evidence Based Reviews),
+   tokens via get_variable_defs on node 1:4259, geometry via the 1600x900
+   source frame, plus the two production Updates screenshots.
+
+   HOW TO ADD A SCREEN
+   1. Add an entry to SCREENS with { name, render }.
+   2. Inside render(), return HTML. Put data-nav="<screenId>" on anything
+      clickable to wire navigation. That attribute is all the router needs.
+   3. Optional: `after` runs post-render (used for the timed drafting beat).
+   ========================================================================== */
+
+/* ------------------------------ content --------------------------------- */
+/* All demo copy comes from demo-content.js. If that file is missing we say so
+   loudly rather than rendering a broken-looking page. */
+const MISSING_CONTENT = typeof window.DEMO_CONTENT === 'undefined';
+
+/* Shape-compatible empty stand-in, so a missing content file degrades into an
+   obvious warning banner instead of a stack trace on line 1. */
+const FALLBACK_CONTENT = {
+  week:'—', poweredBy:0, scanSummary:'', extraPlaceholder:'',
+  questions:{ focus:'—', plans:'—', blockers:'—', extra:'—' },
+  weeks:{ current:[], past:[] },
+  connectors:[],
+  review:{ author:{ name:'—', title:'', pronouns:'' }, sharedAt:'', mood:null, teammates:[] },
+  draft:{ focus:[], plans:[], blockers:[] }
+};
+const C = MISSING_CONTENT ? FALLBACK_CONTENT : window.DEMO_CONTENT;
+
+/* Plain text in, safe HTML out. Authors of demo-content.js write prose, not
+   markup, so escape first — then auto-link ticket refs. */
+function esc(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+function chipTickets(s){
+  return esc(s).replace(/\b([A-Z]{2,6}-\d+)\b/g, '<a class="tix">$1</a>');
+}
+function bullets(list){
+  const item = b => {
+    if(typeof b === 'string') return `<li>${chipTickets(b)}</li>`;
+    const sub = (b.sub && b.sub.length)
+      ? `<ul>${b.sub.map(s=>`<li>${chipTickets(s)}</li>`).join('')}</ul>` : '';
+    return `<li>${chipTickets(b.text)}${sub}</li>`;
+  };
+  return `<ul>${list.map(item).join('')}</ul>`;
+}
+
+/* ------------------------------ icons ----------------------------------- */
+const I = {
+  menu:`<svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2.5 5h13M2.5 9h13M2.5 13h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+  search:`<svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="8.8" cy="8.8" r="5.6" stroke="currentColor" stroke-width="1.6"/><path d="M13.2 13.2 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+  chevDown:`<svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3.5 5.5 7 9l3.5-3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  /* The topbar chips use a solid caret, not the stroked chevron — 7x5 measured. */
+  caret:`<svg class="caret" width="7" height="5" viewBox="0 0 7 5"><path d="M.4.2h6.2a.35.35 0 0 1 .27.58L3.77 4.68a.35.35 0 0 1-.54 0L.13.78A.35.35 0 0 1 .4.2Z" fill="currentColor"/></svg>`,
+  /* Workspace / organisation glyph: tall windowed building + shorter annex. */
+  orgIcon:`<svg class="org-icon" width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2.15" y="1.9" width="5.7" height="12.2" rx="1.1" stroke="currentColor" stroke-width="1.3"/><path d="M7.85 5.75h5.05c.6 0 1.1.5 1.1 1.1v7.25H7.85" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M4.45 4.5h1.1M4.45 7h1.1M4.45 9.5h1.1" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>`,
+  chevRight:`<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  chevUp:`<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 10l4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  download:`<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2v8m0 0L5 7m3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 11.5v1a1.5 1.5 0 0 0 1.5 1.5h8a1.5 1.5 0 0 0 1.5-1.5v-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+  /* Lattice "AI written" sparkle */
+  spark:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 1.6l1.15 3.02L12.4 5.8 9.6 7.5l.55 3.3L8 9.2l-2.15 1.6.55-3.3L3.6 5.8l3.25-1.18L8 1.6Z" fill="currentColor"/><circle cx="13" cy="12.2" r="1.5" fill="currentColor"/></svg>`,
+  thumbUp:`<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M5.5 14V6.8l2.6-4.6c.7.1 1.2.7 1.2 1.4V6h3a1.4 1.4 0 0 1 1.37 1.7l-.8 4.2A1.6 1.6 0 0 1 11.3 13H5.5Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><rect x="2" y="6.8" width="3.5" height="7.2" rx="1" stroke="currentColor" stroke-width="1.3"/></svg>`,
+  thumbDown:`<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10.5 2v7.2l-2.6 4.6c-.7-.1-1.2-.7-1.2-1.4V10h-3A1.4 1.4 0 0 1 2.33 8.3l.8-4.2A1.6 1.6 0 0 1 4.7 3h5.8Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><rect x="10.5" y="2" width="3.5" height="7.2" rx="1" stroke="currentColor" stroke-width="1.3"/></svg>`,
+  close:`<svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4.5 4.5l9 9m0-9-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+  lock:`<svg width="14" height="14" viewBox="0 0 16 16" fill="none"><rect x="3.2" y="7" width="9.6" height="6.6" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.6 7V5.2a2.4 2.4 0 0 1 4.8 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+  comment:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M13.6 8.2c0 2.7-2.5 4.9-5.6 4.9-.7 0-1.4-.1-2-.3l-3 1.1 1-2.5A4.6 4.6 0 0 1 2.4 8.2c0-2.7 2.5-4.9 5.6-4.9s5.6 2.2 5.6 4.9Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>`,
+  gear:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="2.3" stroke="currentColor" stroke-width="1.4"/><path d="M8 1.6v1.5M8 12.9v1.5M2.9 2.9l1.1 1.1M12 12l1.1 1.1M1.6 8h1.5M12.9 8h1.5M2.9 13.1 4 12M12 4l1.1-1.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+  clock:`<svg width="19" height="19" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7.6" stroke="currentColor" stroke-width="1.5"/><path d="M10 5.8V10l3 1.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  external:`<svg width="17" height="17" viewBox="0 0 18 18" fill="none"><path d="M10.6 3.2h4.2v4.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.8 3.2 8.6 9.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M13.4 11v2.7a1.4 1.4 0 0 1-1.4 1.4H4.6a1.4 1.4 0 0 1-1.4-1.4V6.3a1.4 1.4 0 0 1 1.4-1.4H7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+  check:`<svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2.5 6.2l2.3 2.3L9.5 3.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  checkCircle:`<svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9.2" stroke="currentColor" stroke-width="1.6"/><path d="M6.8 11.2l2.9 2.9 5.5-5.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  /* RTE toolbar, mirroring rte-* instances in the Figma file */
+  bold:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4.6 2.6h4a2.6 2.6 0 0 1 0 5.2h-4V2.6Zm0 5.2h4.6a2.7 2.7 0 0 1 0 5.4H4.6V7.8Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>`,
+  italic:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M6.4 2.8h5M4.4 13.2h5M9.4 2.8l-3 10.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+  strike:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M2.6 8h10.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M11.6 4.6C11.2 3.4 9.9 2.7 8.2 2.7c-1.9 0-3.2.9-3.2 2.3 0 1.1.8 1.8 2.3 2.2m-2.9 4.2c.5 1.1 1.8 1.9 3.6 1.9 2 0 3.4-.9 3.4-2.4 0-.7-.3-1.3-.9-1.7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+  underline:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4.4 2.6v5a3.6 3.6 0 0 0 7.2 0v-5M3.4 13.4h9.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+  bullets:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><circle cx="3" cy="4.2" r="1.1" fill="currentColor"/><circle cx="3" cy="8" r="1.1" fill="currentColor"/><circle cx="3" cy="11.8" r="1.1" fill="currentColor"/><path d="M6.4 4.2h7M6.4 8h7M6.4 11.8h7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+  numbers:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M6.6 4.2h6.8M6.6 8h6.8M6.6 11.8h6.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><text x="1" y="5.6" font-size="4.6" font-family="Inter" fill="currentColor">1</text><text x="1" y="9.4" font-size="4.6" font-family="Inter" fill="currentColor">2</text><text x="1" y="13.2" font-size="4.6" font-family="Inter" fill="currentColor">3</text></svg>`,
+  quote:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 3.5v9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M6.4 5.2h6.8M6.4 8h6.8M6.4 10.8h4.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+  link:`<svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M6.6 9.4a2.6 2.6 0 0 0 3.7 0l2-2a2.6 2.6 0 0 0-3.7-3.7l-.7.7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M9.4 6.6a2.6 2.6 0 0 0-3.7 0l-2 2a2.6 2.6 0 0 0 3.7 3.7l.7-.7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+  /* connector marks */
+  github:`<svg width="21" height="21" viewBox="0 0 20 20" fill="none"><path d="M10 1.7a8.3 8.3 0 0 0-2.62 16.17c.41.08.56-.18.56-.4v-1.5c-2.3.5-2.79-1.1-2.79-1.1-.38-.96-.92-1.22-.92-1.22-.75-.51.06-.5.06-.5.83.06 1.27.85 1.27.85.74 1.27 1.94.9 2.41.69.08-.54.29-.9.53-1.11-1.84-.21-3.77-.92-3.77-4.1 0-.9.32-1.64.85-2.22-.09-.21-.37-1.06.08-2.2 0 0 .69-.22 2.26.85a7.8 7.8 0 0 1 4.11 0c1.57-1.07 2.26-.85 2.26-.85.45 1.14.17 1.99.08 2.2.53.58.85 1.32.85 2.22 0 3.19-1.94 3.89-3.79 4.09.3.26.56.76.56 1.53v2.27c0 .22.15.49.57.4A8.3 8.3 0 0 0 10 1.7Z" fill="#1b1f3a"/></svg>`,
+  jira:`<img class="brand-logo" alt="Jira" src="data:image/png;base64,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">`,
+  notion:`<img class="brand-logo" alt="Notion" src="data:image/png;base64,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">`,
+  /* Glean: circular mask rather than white-keying — the "g" is white and
+     sits inside the disc, so keying white would erase the glyph. */
+  glean:`<img class="brand-logo" alt="Glean" src="data:image/png;base64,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">`,
+  /* small source-type glyphs used in the evidence panel */
+  /* Lattice nest mark — the actual brand artwork, un-matted from the
+     supplied screenshot and embedded at 5x (180x100) so it stays crisp
+     on retina. Displayed at 36x20, matching the source aspect of 1.8. */
+  latticeMark:`<img class="lattice-mark" alt="Lattice" src="data:image/png;base64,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">`,
+  /* Tim's avatar, cropped from the supplied button screenshot and
+     re-encoded as a 60x60 JPEG (1.3 KB) — 3x the 20px display size. */
+  avatarTim:`<img class="avatar-photo" alt="Tim" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAA8ADwDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAABgcEBQgDAf/EACsQAAEDAwQBBAIBBQAAAAAAAAECAwQABQYHERIhMRMUIkFRYUIIIyQyM//EABoBAQADAQEBAAAAAAAAAAAAAAQCAwUBAAb/xAAeEQACAgIDAQEAAAAAAAAAAAABAgADETEEEiEFE//aAAwDAQACEQMRAD8AYuueulxdurePY7HD9udGzjoNZTyB2Y/PcW0ASoknuiuUmWu3KaecV6p8KJoHkQHos8c5xUVHsb1nFy/piyoAwJbWO4GQ0Le+OJT9miNVwbg7Jd/5geQaDYcZci9MxLaS7IdISeP1WgbToQ65jKHLpJPqPJ32V9VDKjcRRU9niiK+25Ljs+f7MvhKyduzRGlgh30kEFkjpQodzb+n2dZpqbjZpKlqB32TUvGJktpoWqeD7hvo71xWQ6MnZx7KtiH+NZbcsJkNy7az6q+Y3H6rVeP6q2Odj0aTcHktSFJHNO/g1kNPFzZINd0tzQNkSFBP0N6vS0rBunaAbpdSyVPjl15FBlxEZqfycVuVHr9UaIlcY6ojqd0qH+1Ly/QJCrt/iqKkb9/qjVmXXDrqHehOOLd1bXcJKwuOk7gHsCtg3LIrMlxDBktOFA24JPisw6BRUqyV6Mp35rTse/FOhOm0WBlTlzTcVucgSUKV0K9bjGZpfLLZ1Id5y20s3pMcymSFnbgo9ilLeIgb1DdnxwCy544+Kn3HTJy4aivzl3FQTz3CQroVMusNu3yUw21BxaR2TRKmHaaPOQuJHZZWhwK/Jq5bT/bHdQWSlfEHyKs0Mp4D5U8anzTD2KZt1tMZSnOzt5oTub7rTq1tj4n7ouuNvTaT7eW+kk+O6DJ78ic8u3woi1lXQWBVKA5iGAIyZa4NlTmGXdV6LxIPZFOO26qXDLoi5dvBASO9jQDi+hd6umPmROe+Lg+KfxQJe3ck0lyc4+nk2272HFeKeKAy+iRp5/5N1EMMg1CvuP35UqStQbB3O5rjjGfHK8pW+XN00m8lyO95FIciPJLoUduaRTE0nw+XCil8tq5HujrxkB1Lr+bY+jHS0tPlJ7rt7tQ65VTNJktBQWhSdvzUVy5BLhBUK5Cn3csbrpLkEvOo9vvLbyOR87dUfowKwYpaVpLLbj6R5I7rV1/tNveiLnORkF9Cel7d1l3L3nF3mShSvjueq1UqVUJAgQ5JxPMSurjzim2yQho78aXus9ntmdNFTzXCS2eIWkd0T40tTU1wIOwI7qbJgxnN1LaBJV90oHsmMSGMPmIK0aeKs8dkvRebR/mod03rKxb4FlbMFsFf8hRTkUOMnHGAlpI6/FD0RpDVv+CdqzrECtNBTmc7jIjvMpHoHdR4niKL7XoLIvFrauKErCXRuNxRFpbZLbdLy23NjJdTvvsRWkmWWojCGGG0obSNgkfVU10g+mQus6nAn//Z">`
+};
+
+/* ------------------------------ shared chrome --------------------------- */
+
+function topbar(){
+  return `
+  <div class="topbar">
+    <div class="tb-left">
+      <button class="navbtn" title="Menu">${I.menu}</button>
+      <div class="wordmark">${I.latticeMark}<span class="wm-text">Lattice</span></div>
+    </div>
+    <div class="tb-mid">
+      <div class="search">
+        ${I.search}<span class="sp">Search or ask a question</span>
+        <span class="askai">${I.spark} Ask AI</span>
+      </div>
+    </div>
+    <div class="tb-right">
+      <button class="chip-btn">${I.orgIcon}Lattice ${I.caret}</button>
+      <button class="chip-btn">${I.avatarTim}Tim ${I.caret}</button>
+    </div>
+  </div>`;
+}
+
+/* `tab` is 'my' (author view, screens 1-6) or 'team' (manager view, 7-8).
+   The Download CSV action is pulled in by --content-inset so it lines up with
+   the right edge of the content column rather than the frame. */
+function pagehead(tab){
+  tab = tab || 'my';
+  const team = tab === 'team';
+  /* Once an update is submitted, "My updates" should land on the submitted
+     state rather than the empty one. */
+  const myTarget = STATE.submitted ? 's6' : 's1';
+  return `
+  <div class="pagehead">
+    <div class="frame">
+      <div class="crumbs">
+        <a data-nav="${myTarget}">Updates</a>
+        <span class="sep">${I.chevRight}</span>
+        <span class="cur">${team ? 'Team updates' : 'My updates'}</span>
+      </div>
+      <div class="pagetitle-row ${team?'wide':''}">
+        <div>
+          <div class="pagetitle">Updates</div>
+        </div>
+        <button class="btn btn-secondary">${I.download} Download CSV</button>
+      </div>
+      <div class="tabs">
+        <button class="tab ${team?'on':''}" ${team?'':'data-nav="s7"'}>Team updates</button>
+        <button class="tab ${team?'':'on'}" ${team?`data-nav="${myTarget}"`:''}>My updates</button>
+        <button class="tab">Public updates</button>
+      </div>
+    </div>
+  </div>`;
+}
+
+/* mood key -> emoji, sharing the same table as the sentiment picker so the
+   rail and the "How are you feeling" panel can never disagree. */
+function moodEmoji(key){
+  const m = MOODS.find(x => x.k === key);
+  return m ? m.e : null;
+}
+
+function rail(){
+  /* Selection follows C.week, so changing the week in demo-content.js can't
+     leave the rail highlighting a different one. */
+  const row = w => {
+    const isThisWeek = w.label === C.week;
+    /* Once the update is submitted, the week being reported on inherits the
+       sentiment picked in the "How are you feeling this week?" panel — the
+       rail stops showing "--" and reads like the rated past weeks. */
+    const key = (isThisWeek && STATE.submitted && STATE.mood) ? STATE.mood : w.mood;
+    const e = key ? moodEmoji(key) : null;
+    return `<button class="rail-row ${isThisWeek?'on':''}">
+      <span>${esc(w.label)}</span>
+      <span class="meta${e?' emoji':''}">${e || '--'}</span></button>`;
+  };
+  return `
+  <div class="rail">
+    <div class="rail-label">Current</div>
+    <div class="rail-divider"></div>
+    ${(C.weeks.current||[]).map(row).join('')}
+    <div class="rail-label" style="padding-top:16px">Past</div>
+    <div class="rail-divider"></div>
+    ${(C.weeks.past||[]).map(row).join('')}
+    <div class="rail-more"><span>Show more</span></div>
+  </div>`;
+}
+
+/* Editable region. `key` is what edits are stored under — screens that should
+   share text (s5 draft -> s6 submitted) deliberately use the same key. */
+function editable(key, html, placeholder){
+  const empty = !html || !html.trim();
+  return `<div class="prose editable${empty?' is-empty':''}" contenteditable="true"
+    spellcheck="true" data-edit="${key}"
+    data-placeholder="${placeholder||'Write your update…'}">${html||''}</div>`;
+}
+/* Same content, read-only. Hydrates from the same key so the submitted screen
+   reflects whatever was actually typed. */
+function readonlyBody(key, html){
+  return `<div class="prose" data-edit-view="${key}">${html}</div>`;
+}
+
+function rteBar(aiLabel, aiNav, disabled){
+  const t = (cmd,icon,label) => `<button data-cmd="${cmd}" title="${label}">${icon}</button>`;
+  return `
+  <div class="rte">
+    <div class="rte-tools">
+      ${t('bold',I.bold,'Bold')}${t('italic',I.italic,'Italic')}
+      ${t('strikeThrough',I.strike,'Strikethrough')}${t('underline',I.underline,'Underline')}
+      <span class="rte-div"></span>
+      ${t('insertUnorderedList',I.bullets,'Bulleted list')}
+      ${t('insertOrderedList',I.numbers,'Numbered list')}
+      ${t('formatBlock',I.quote,'Quote')}
+      <span class="rte-div"></span>
+      ${t('createLink',I.link,'Link')}
+    </div>
+    ${aiLabel ? `<button class="btn-ai" ${disabled?'disabled':''} ${aiNav?`data-nav="${aiNav}"`:''}>${I.spark} ${aiLabel}</button>` : ''}
+  </div>`;
+}
+
+function aiBadge(){ return `<span class="badge">${I.spark} AI Written</span>`; }
+
+/* Avatars. Only one real portrait exists (the signed-in user), so everyone else
+   gets deterministic initials on a colour derived from their name — stable
+   across renders, and no fabricated likenesses. */
+const AVATAR_SRC = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAA8ADwDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAABgcEBQgDAf/EACsQAAEDAwQBBAIBBQAAAAAAAAECAwQABQYHERIhMRMUIkFRYUIIIyQyM//EABoBAQADAQEBAAAAAAAAAAAAAAQCAwUBAAb/xAAeEQACAgIDAQEAAAAAAAAAAAABAgADETEEEiEFE//aAAwDAQACEQMRAD8AYuueulxdurePY7HD9udGzjoNZTyB2Y/PcW0ASoknuiuUmWu3KaecV6p8KJoHkQHos8c5xUVHsb1nFy/piyoAwJbWO4GQ0Le+OJT9miNVwbg7Jd/5geQaDYcZci9MxLaS7IdISeP1WgbToQ65jKHLpJPqPJ32V9VDKjcRRU9niiK+25Ljs+f7MvhKyduzRGlgh30kEFkjpQodzb+n2dZpqbjZpKlqB32TUvGJktpoWqeD7hvo71xWQ6MnZx7KtiH+NZbcsJkNy7az6q+Y3H6rVeP6q2Odj0aTcHktSFJHNO/g1kNPFzZINd0tzQNkSFBP0N6vS0rBunaAbpdSyVPjl15FBlxEZqfycVuVHr9UaIlcY6ojqd0qH+1Ly/QJCrt/iqKkb9/qjVmXXDrqHehOOLd1bXcJKwuOk7gHsCtg3LIrMlxDBktOFA24JPisw6BRUqyV6Mp35rTse/FOhOm0WBlTlzTcVucgSUKV0K9bjGZpfLLZ1Id5y20s3pMcymSFnbgo9ilLeIgb1DdnxwCy544+Kn3HTJy4aivzl3FQTz3CQroVMusNu3yUw21BxaR2TRKmHaaPOQuJHZZWhwK/Jq5bT/bHdQWSlfEHyKs0Mp4D5U8anzTD2KZt1tMZSnOzt5oTub7rTq1tj4n7ouuNvTaT7eW+kk+O6DJ78ic8u3woi1lXQWBVKA5iGAIyZa4NlTmGXdV6LxIPZFOO26qXDLoi5dvBASO9jQDi+hd6umPmROe+Lg+KfxQJe3ck0lyc4+nk2272HFeKeKAy+iRp5/5N1EMMg1CvuP35UqStQbB3O5rjjGfHK8pW+XN00m8lyO95FIciPJLoUduaRTE0nw+XCil8tq5HujrxkB1Lr+bY+jHS0tPlJ7rt7tQ65VTNJktBQWhSdvzUVy5BLhBUK5Cn3csbrpLkEvOo9vvLbyOR87dUfowKwYpaVpLLbj6R5I7rV1/tNveiLnORkF9Cel7d1l3L3nF3mShSvjueq1UqVUJAgQ5JxPMSurjzim2yQho78aXus9ntmdNFTzXCS2eIWkd0T40tTU1wIOwI7qbJgxnN1LaBJV90oHsmMSGMPmIK0aeKs8dkvRebR/mod03rKxb4FlbMFsFf8hRTkUOMnHGAlpI6/FD0RpDVv+CdqzrECtNBTmc7jIjvMpHoHdR4niKL7XoLIvFrauKErCXRuNxRFpbZLbdLy23NjJdTvvsRWkmWWojCGGG0obSNgkfVU10g+mQus6nAn//Z';
+const AV_COLORS = ['#2f7d72','#8a5cd6','#c2603f','#3a6ea8','#a84670','#5d7a2e'];
+function avatarFor(name, photo, size){
+  const px = size === 'lg' ? 40 : 32;
+  if(photo && name === 'Tim') {
+    return `<img class="avatar-round" style="width:${px}px;height:${px}px"
+      alt="Tim" src="${AVATAR_SRC}">`;
+  }
+  const parts = String(name).trim().split(/\s+/);
+  const initials = (parts[0][0] + (parts[1] ? parts[1][0] : '')).toUpperCase();
+  let hash = 0;
+  for(const ch of name) hash = (hash * 31 + ch.charCodeAt(0)) & 0xffff;
+  const bg = AV_COLORS[hash % AV_COLORS.length];
+  return `<span class="avatar-fallback" style="width:${px}px;height:${px}px;
+    background:${bg};font-size:${size==='lg'?14:12}px">${initials}</span>`;
+}
+
+function cardHead(q, opts={}){
+  return `
+  <div class="card-head">
+    <div class="card-q">${q}</div>
+    <div class="card-head-right">
+      ${opts.badge ? aiBadge() : ''}
+      ${opts.rate ? `<button class="iconbtn" title="Helpful">${I.thumbUp}</button>
+                     <button class="iconbtn" title="Not helpful">${I.thumbDown}</button>` : ''}
+    </div>
+  </div>`;
+}
+
+/* ------------------------------ draft copy ------------------------------- */
+/* Rendered from the plain-text bullets in demo-content.js. */
+const FOCUS_BODY = bullets(C.draft.focus);
+const PLANS_BODY = bullets(C.draft.plans);
+const BLOCK_BODY = bullets(C.draft.blockers);
+
+const Q1 = esc(C.questions.focus);
+const Q2 = esc(C.questions.plans);
+const Q3 = esc(C.questions.blockers);
+const Q4 = esc(C.questions.extra);
+
+/* ------------------------------ bottom section -------------------------- */
+/* Sentiment + visibility live outside EDITS because they aren't text. */
+/* `submitted` flips once the update is shared, which is what lets the rail
+   show this week's sentiment instead of "--". Survives navigating back, since
+   a submitted week stays submitted; cleared by Restart. */
+const STATE = { mood:null, vis:'private', submitted:false, viewing:null, reviewed:false };
+
+const MOODS = [
+  {k:'awful',   e:'😞', l:'Awful'},
+  {k:'poor',    e:'😟', l:'Poor'},
+  {k:'neutral', e:'😐', l:'Neutral'},
+  {k:'good',    e:'🙂', l:'Good'},
+  {k:'great',   e:'😄', l:'Great'}
+];
+
+/* Sentiment shown on the manager side. A live selection always wins; failing
+   that we fall back to the value declared in demo-content.js, so opening the
+   review modal directly (via #s8 or the Team updates tab) still shows a
+   highlighted face rather than five blank ones. */
+function reviewMood(){
+  /* Precedence, in order:
+     1. a face picked anywhere in the demo always wins — it must show up in the
+        manager view whether or not Share update was clicked afterwards;
+     2. submitted with no face picked -> nothing selected, because the author
+        genuinely skipped the question;
+     3. never touched (e.g. opening #s8 cold) -> the content-file default, so
+        the review screen still demonstrates a selected sentiment. */
+  if(STATE.mood)     return STATE.mood;
+  if(STATE.submitted) return null;
+  return (C.review && C.review.mood) || null;
+}
+
+/* `moodKey` overrides the live selection — used by the manager view so the
+   chosen face is highlighted even when the modal is opened directly. */
+function sentiment(readonly, moodKey){
+  const sel = moodKey !== undefined ? moodKey : STATE.mood;
+  return `
+  <div class="mood-head">How are you feeling this week?</div>
+  <div class="mood-panel">
+    <div class="mood-row">
+      ${MOODS.map(m=>`
+        <button class="mood ${sel===m.k?'on':''}" ${readonly?'disabled':`data-mood="${m.k}"`}>
+          <span class="mood-e">${m.e}</span>
+          <span class="mood-l">${m.l}</span>
+        </button>`).join('')}
+    </div>
+    ${readonly
+      /* Read-only contexts show the free-text answer slot instead of the
+         "Share more" affordance, matching the production review modal. The
+         prototype never captures that text, so it is always empty. */
+      ? `<div class="rv-noanswer">No answer given</div>`
+      : `<div class="mood-more">
+      <button class="btn btn-secondary btn-sm">${I.comment} Share more</button>
+    </div>`}
+  </div>`;
+}
+
+/* canShare is false until there's a draft — a disabled primary reads more
+   clearly than a button that submits an empty update. */
+function footerBar(canShare){
+  return `
+  <div class="footer-div"></div>
+  <div class="footer-bar">
+    <div class="footer-left">
+      <button class="btn btn-primary" ${canShare?'data-nav="s6"':'disabled'}>Share update</button>
+      <div class="seg">
+        <button class="seg-btn ${STATE.vis==='public'?'on':''}" data-vis="public">Public</button>
+        <button class="seg-btn ${STATE.vis==='private'?'on':''}" data-vis="private">${I.lock} Private</button>
+      </div>
+    </div>
+    <div class="save-ind" id="saveInd">${I.check} Draft saved</div>
+  </div>`;
+}
+
+/* Q4 is never AI-drafted — the agent has no evidence for "anything else on
+   your mind", so it stays a human-only field on every screen. */
+function extraCard(readonly){
+  const body = EDITS.m4;
+  if(readonly) return body && body.trim()
+    ? `<div class="card">${cardHead(Q4)}<div class="card-body">
+         <div class="editor plain">${readonlyBody('m4', body)}</div></div></div>`
+    : '';
+  return `<div class="card">${cardHead(Q4)}<div class="card-body">
+    <div class="editor">${editable('m4','',C.extraPlaceholder)}</div>
+  </div></div>`;
+}
+
+/* ------------------------------ page shell ------------------------------ */
+const CONTENT_WARNING = `
+  <div style="background:#fdecea;border:1px solid #f1a9a0;color:#8c2f22;
+    padding:14px 20px;font-size:15px;font-weight:600;text-align:center">
+    demo-content.js not found — keep it in the same folder as this HTML file.
+  </div>`;
+
+/* opts.tab  — 'my' | 'team'
+   opts.rail — false for the team view, which is a full-width table with no
+               week rail; the content then fills the frame instead of sitting
+               in the 1020px column. */
+function shell(contentHTML, opts){
+  opts = opts || {};
+  const withRail = opts.rail !== false;
+  return (MISSING_CONTENT ? CONTENT_WARNING : '') + topbar() + pagehead(opts.tab) + `
+  <div class="body-area">
+    <div class="frame">
+      ${withRail ? rail() : ''}
+      <div class="${withRail ? 'content' : 'content-wide'}">${contentHTML}</div>
+    </div>
+  </div>`;
+}
+
+/* Row data is shared with screen 8 so the modal can show whichever person was
+   clicked, rather than always the pinned author. */
+function teamRows(){
+  const R = C.review || {};
+  const mates = R.teammates || [];
+  const past = C.weeks.past || [];
+  const rows = [];
+  /* The update awaiting review is always listed, whether or not the author
+     journey was played first — otherwise landing on this tab directly leaves
+     no way into the review modal and the tab becomes a dead end. */
+  const stamp = (R.sharedAt || '').split('@')[0].trim();
+  rows.push({ week: C.week, mood: reviewMood(), person: R.author, me: true,
+              reviewed: STATE.reviewed,
+              when: (STATE.reviewed ? 'Reviewed ' : 'Shared ') + stamp });
+  past.forEach((w,i) => {
+    const p = mates[i % (mates.length || 1)];
+    /* Past weeks read "Reviewed", the pending one reads "Shared" — the status
+       lives in that column now rather than in a separate tag. */
+    if(p) rows.push({ week: w.label, mood: w.mood, person: p,
+                      when: 'Reviewed ' + w.label.split('–')[1].trim() });
+  });
+  return rows;
+}
+
+/* ============================== SCREENS ================================= */
+const SCREENS = {
+
+/* ---- 1. Not connected -------------------------------------------------- */
+s1:{ name:'Updates · not connected', render(){
+  return shell(`
+    <div class="content-head">
+      <div class="content-title">Current update</div>
+      <div class="content-head-right">
+        <button class="btn btn-secondary btn-sm" data-nav="s2">Connect apps</button>
+      </div>
+    </div>
+    <div class="card">
+      ${cardHead(Q1)}
+      <div class="card-body">
+        <div class="callout">
+          <div style="display:flex;gap:14px;align-items:flex-start">
+            <div style="color:var(--icon-accent);padding-top:2px">${I.spark}</div>
+            <div style="flex:1">
+              <div style="font-size:16px;line-height:24px;font-weight:600">Write this update from your actual work</div>
+              <div style="font-size:15px;line-height:22px;color:var(--text-secondary);margin-top:6px;max-width:720px">
+                Connect GitHub, Jira, and Notion and Lattice Agent will draft your update from what you
+                actually shipped this week — with links back to the source.
+              </div>
+              <button class="btn-ai" style="margin-top:16px" data-nav="s2">${I.spark} Connect apps</button>
+            </div>
+          </div>
+        </div>
+        <div class="editor" style="margin-top:20px">
+          ${editable('m1','','Or write your update manually…')}
+          ${rteBar()}
+        </div>
+      </div>
+    </div>
+    <div class="card">${cardHead(Q2)}<div class="card-body">
+      <div class="editor">${editable('m2','','Write your plans for next week…')}${rteBar()}</div>
+    </div></div>
+    <div class="card">${cardHead(Q3)}<div class="card-body">
+      <div class="editor">${editable('m3','','Anything blocking you…')}${rteBar()}</div>
+    </div></div>
+    ${extraCard()}
+    ${sentiment()}
+    ${footerBar(false)}
+  `);
+}},
+
+/* ---- 2. Connect your tools (modal over screen 1) ----------------------- */
+s2:{ name:'Connect your tools', render(){
+  /* screen 2 is screen 1 with a modal on top — reuse rather than duplicate */
+  return SCREENS.s1.render();
+}, overlay(){
+  const LOGO = { github:I.github, jira:I.jira, notion:I.notion, glean:I.glean };
+
+  const row = c => {
+    const connected = c.status === 'connected';
+    const status = connected
+      ? (c.account
+          ? `<span class="conn-who">${I.avatarTim}<span class="nm">${esc(c.account.name)}</span><span class="em">${esc(c.account.email)}</span></span>`
+          : `<span class="conn-on">${I.check} Connected</span>`)
+      : 'Not connected';
+    const action = connected
+      ? `<button class="linkbtn">Disconnect</button>`
+      : `<button class="btn btn-primary btn-sm" data-nav="s3">Connect</button>`;
+    return `
+    <div class="conn ${connected?'done':''}">
+      <div class="conn-logo">${LOGO[c.logo] || ''}</div>
+      <div class="conn-name">${esc(c.name)}</div>
+      <div class="conn-status">${status}</div>
+      ${action}
+    </div>`;
+  };
+
+  return `
+  <div class="scrim" data-nav="s1" data-scrim="1">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title">Connect your tools to Lattice Agent</div>
+        <button class="iconbtn" data-nav="s1">${I.close}</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-intro">Connect your work tools so Lattice Agent can use them on your behalf when you ask.</div>
+        ${(C.connectors||[]).map(row).join('')}
+      </div>
+    </div>
+  </div>`;
+}},
+
+/* ---- 3. Tools connected ----------------------------------------------- */
+s3:{ name:'Tools connected', render(){
+  return shell(`
+    <div class="content-head">
+      <div class="content-title">Current update</div>
+      <div class="content-head-right">
+        <!-- screens 3-4 are post-connection, so all connectors count -->
+        <span class="badge">${I.check} ${C.connectors.length} connected</span>
+        <button class="btn btn-secondary btn-sm" data-nav="s2">Connect apps</button>
+      </div>
+    </div>
+    <div class="card ai">
+      ${cardHead(Q1,{badge:true})}
+      <div class="card-body">
+        <div class="placeholder-line">${esc(C.scanSummary)}</div>
+        <div class="editor" style="margin-top:16px">
+          ${editable('m1','','Write your update, or let the agent draft it…')}
+          ${rteBar('Draft from my work','s4')}
+        </div>
+      </div>
+    </div>
+    <div class="card">${cardHead(Q2)}<div class="card-body">
+      <div class="editor">${editable('m2','','Write your plans for next week…')}${rteBar('Draft from my work','s4')}</div>
+    </div></div>
+    <div class="card">${cardHead(Q3)}<div class="card-body">
+      <div class="editor">${editable('m3','','Anything blocking you…')}${rteBar('Draft from my work','s4')}</div>
+    </div></div>
+    ${extraCard()}
+    ${sentiment()}
+    ${footerBar(false)}
+  `);
+}},
+
+/* ---- 4. Drafting from evidence (timed) -------------------------------- */
+s4:{ name:'Drafting from evidence', render(){
+  const bars = n => Array.from({length:n},(_,i)=>
+    `<div class="sk" style="width:${[100,94,88,72,96,80][i%6]}%"></div>`).join('');
+  return shell(`
+    <div class="content-head">
+      <div class="content-title">Current update</div>
+      <div class="content-head-right">
+        <span class="badge">${I.check} ${C.connectors.length} connected</span>
+      </div>
+    </div>
+    <div class="card ai">
+      ${cardHead(Q1,{badge:true})}
+      <div class="card-body">${bars(4)}${rteBar('Drafting…',null,true)}</div>
+    </div>
+    <div class="card">${cardHead(Q2,{badge:true})}<div class="card-body">${bars(3)}</div></div>
+    <div class="card">${cardHead(Q3,{badge:true})}<div class="card-body">${bars(2)}</div></div>
+    <div style="text-align:center;color:var(--text-secondary);font-size:14px;margin-top:8px">
+      Reading ${C.poweredBy} sources from ${esc(C.week)}
+    </div>
+    ${extraCard()}
+    ${sentiment()}
+    ${footerBar(false)}
+  `);
+}, after(){ setTimeout(()=>{ if(current==='s4') go('s5'); }, 1600); }},
+
+/* ---- 5. Draft with evidence ------------------------------------------- */
+s5:{ name:'Draft with evidence', render(){
+  return shell(`
+    <div class="content-head">
+      <div class="content-title">Current update</div>
+      <div class="content-head-right">
+        <button class="linkbtn">Powered by ${C.poweredBy} sources</button>
+      </div>
+    </div>
+    <div class="card ai">
+      ${cardHead(Q1,{badge:true,rate:true})}
+      <div class="card-body">
+        <div class="editor">${editable('q1',FOCUS_BODY)}${rteBar('Refine with agent')}</div>
+      </div>
+    </div>
+    <div class="card ai">
+      ${cardHead(Q2,{badge:true,rate:true})}
+      <div class="card-body">
+        <div class="editor">${editable('q2',PLANS_BODY)}${rteBar('Refine with agent')}</div>
+      </div>
+    </div>
+    <div class="card ai">
+      ${cardHead(Q3,{badge:true,rate:true})}
+      <div class="card-body">
+        <div class="editor">${editable('q3',BLOCK_BODY)}${rteBar('Refine with agent')}</div>
+      </div>
+    </div>
+    ${extraCard()}
+    ${sentiment()}
+    ${footerBar(true)}
+  `);
+}},
+
+/* ---- 6. Update submitted ---------------------------------------------- */
+s6:{ name:'Update submitted', render(){
+  /* Read-only, but keyed to the same store as screen 5 — so the submitted
+     update shows whatever was actually edited, not the pristine AI draft. */
+  const ro = (q, key, body) => `
+    <div class="card">
+      ${cardHead(q,{badge:true})}
+      <div class="card-body">
+        <div class="editor plain">${readonlyBody(key, body)}</div>
+      </div>
+    </div>`;
+  return shell(`
+    <div class="content-head">
+      <div class="content-title">${esc(C.week)}</div>
+      <div class="content-head-right">
+        <button class="linkbtn">Powered by ${C.poweredBy} sources</button>
+      </div>
+    </div>
+    <div class="banner" style="margin-bottom:24px">
+      <span style="color:var(--text-success)">${I.checkCircle}</span>
+      <div>
+        <span class="bt">Update submitted for ${esc(C.week)}.</span>
+        <span class="bs">Your manager can see it in Team updates.</span>
+      </div>
+    </div>
+    ${ro(Q1, 'q1', FOCUS_BODY)}
+    ${ro(Q2, 'q2', PLANS_BODY)}
+    ${ro(Q3, 'q3', BLOCK_BODY)}
+    ${extraCard(true)}
+    ${sentiment(true)}
+    <div class="footer-div"></div>
+    <div class="footer-bar">
+      <div class="shared-note">${I.check} Shared ${STATE.vis === 'private' ? 'privately' : 'publicly'} &middot; ${esc(C.week)}</div>
+      <div class="save-ind">${STATE.mood ? 'Felt ' + MOODS.find(m=>m.k===STATE.mood).l.toLowerCase() + ' this week' : 'No sentiment recorded'}</div>
+    </div>
+  `);
+}, toast:'Update submitted'},
+
+/* ---- 7. Team updates (manager view) ------------------------------------ */
+/* Rows are generated from the week list crossed with the teammate list, so the
+   table stays in step with demo-content.js instead of being a second copy of
+   the same data. The signed-in user's own submitted update is pinned on top. */
+s7:{ name:'Team updates · manager view', render(){
+  const rows = teamRows();
+
+  const tr = (r,i) => {
+    const e = r.mood ? moodEmoji(r.mood) : null;
+    return `
+    <tr>
+      <td class="c-week">${esc(r.week)}</td>
+      <td class="c-mood">${e ? `<span class="mood-chip m-${r.mood}">${e}</span>` : ''}</td>
+      <td class="c-who">
+        <span class="who">
+          ${avatarFor(r.person.name, r.me)}
+          <span class="nm">${esc(r.person.name)}</span>
+          <span class="pr">(${esc(r.person.pronouns)})</span>
+        </span>
+      </td>
+      <td class="c-when">${esc(r.when)}</td>
+      <td class="c-act">
+        ${(r.me && !r.reviewed)
+          ? `<button class="btn btn-primary btn-row" data-view="${i}" data-nav="s8">Review</button>`
+          : `<button class="btn btn-secondary btn-row" data-view="${i}" data-nav="s8">View</button>`}
+      </td>
+    </tr>`;
+  };
+
+  return shell(`
+    <div class="team-head">
+      <div class="team-title">Recent updates</div>
+      <div class="team-head-right">
+        <label class="chk-inline"><span class="ck"></span> Hide reviewed</label>
+        <button class="btn btn-secondary">${I.gear} Settings</button>
+      </div>
+    </div>
+    <table class="tbl">
+      <thead><tr>
+        <th>Update</th><th></th><th>Person</th><th>Shared</th><th></th>
+      </tr></thead>
+      <tbody>${rows.map(tr).join('')}</tbody>
+    </table>
+    <div class="tbl-foot">
+      <div class="per-page">
+        <select><option>20</option><option>50</option></select>
+        <span>per page</span>
+      </div>
+      <div class="range">1 – ${rows.length} of ${rows.length}</div>
+    </div>
+  `, { tab:'team', rail:false });
+}},
+
+/* ---- 8. Manager review modal ------------------------------------------- */
+/* The bodies use the SAME edit-store keys as screens 5 and 6, so whatever was
+   actually written (or edited) in the draft is what the manager reads here. */
+s8:{ name:'Manager review', render(){ return SCREENS.s7.render(); }, overlay(){
+  const R = C.review || {};
+  /* Whichever row's View button was clicked. Note the body text is the same
+     demo update for every person — only the identity in the header changes. */
+  const rows = teamRows();
+  const picked = (STATE.viewing != null && rows[STATE.viewing]) ? rows[STATE.viewing] : rows[0];
+  const author = picked.person || { name:'—', title:'', pronouns:'' };
+  const first = author.name.split(' ')[0];
+
+  const section = (q, key, body) => `
+    <div class="rv-section">
+      <div class="rv-q">
+        <div class="rv-q-text">${q}</div>
+        <button class="rv-agenda">Add to agenda with ${esc(first)}</button>
+      </div>
+      ${readonlyBody(key, body)}
+      <div class="rv-comment">${avatarFor('Tim', true)} Add comment</div>
+    </div>`;
+
+  const extra = (EDITS.m4 && EDITS.m4.trim())
+    ? section(Q4, 'm4', EDITS.m4) : '';
+
+  return `
+  <div class="scrim scrim-review" data-nav="s7" data-scrim="1">
+    <div class="modal modal-review">
+      <div class="rv-head">
+        ${avatarFor(author.name, true, 'lg')}
+        <div class="rv-id">
+          <div class="rv-name">${esc(author.name)}</div>
+          <div class="rv-title">${esc(author.title)}</div>
+        </div>
+        <div class="rv-head-actions">
+          <button class="iconbtn">${I.external}</button>
+          <button class="iconbtn" data-nav="s7">${I.close}</button>
+        </div>
+      </div>
+
+      <div class="rv-body">
+        <div class="rv-week">${I.clock} Week of ${esc(picked.week)}</div>
+        ${section(Q1, 'q1', FOCUS_BODY)}
+        ${section(Q2, 'q2', PLANS_BODY)}
+        ${section(Q3, 'q3', BLOCK_BODY)}
+        ${extra}
+        <div class="rv-section">
+          ${sentiment(true, reviewMood())}
+          <div class="rv-comment">${avatarFor('Tim', true)} Add comment</div>
+        </div>
+      </div>
+
+      <div class="rv-foot">
+        <button class="btn btn-primary" data-mark-reviewed="1" data-nav="s7">Mark as reviewed</button>
+        <div class="rv-shared">${I.lock} Shared ${STATE.vis==='private'?'privately':'publicly'} - ${esc(R.sharedAt||'')}</div>
+      </div>
+    </div>
+  </div>`;
+}}
+
+};
+
+const ORDER = ['s1','s2','s3','s4','s5','s6','s7','s8'];
+
+/* ============================== ROUTER ================================== */
+let current = null;
+let hinting = false;
+
+/* ---------------------------------------------------------------------------
+   EDIT STORE
+   Screens are re-rendered from scratch on every navigation, so anything typed
+   has to live outside the DOM or it dies on the next click. Keyed by the
+   data-edit / data-edit-view attribute:
+     q1..q3  the AI draft (shared by screen 5 and screen 6)
+     m1..m3  manual entry on screens 1 and 3
+   --------------------------------------------------------------------------- */
+const EDITS = {};
+
+function markEmpty(el){ el.classList.toggle('is-empty', !el.textContent.trim()); }
+
+function applyEdits(root){
+  root.querySelectorAll('[data-edit],[data-edit-view]').forEach(el=>{
+    const k = el.dataset.edit || el.dataset.editView;
+    if(EDITS[k] != null) el.innerHTML = EDITS[k];
+    if(el.isContentEditable) markEmpty(el);
+  });
+}
+
+/* persist on every keystroke, and flash the autosave indicator */
+let saveTimer = null;
+document.addEventListener('input', e=>{
+  const el = e.target.closest && e.target.closest('[data-edit]');
+  if(!el) return;
+  EDITS[el.dataset.edit] = el.innerHTML;
+  markEmpty(el);
+
+  const ind = document.getElementById('saveInd');
+  if(ind){
+    ind.classList.add('saving');
+    ind.innerHTML = 'Saving…';
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(()=>{
+      ind.classList.remove('saving');
+      ind.innerHTML = I.check + ' Draft saved';
+    }, 900);
+  }
+});
+
+/* ---- sentiment + visibility --------------------------------------------- */
+/* Patched in place rather than re-rendered, so a click here never restarts
+   the screen-4 timer or blows away focus in an editor. */
+document.addEventListener('click', e=>{
+  const m = e.target.closest && e.target.closest('[data-mood]');
+  if(m){
+    STATE.mood = STATE.mood === m.dataset.mood ? null : m.dataset.mood;
+    document.querySelectorAll('[data-mood]').forEach(b=>
+      b.classList.toggle('on', b.dataset.mood === STATE.mood));
+    return;
+  }
+  /* Which Team-updates row was clicked. Set without returning so the
+     data-nav handler still fires and navigates to the review modal. */
+  const rv = e.target.closest && e.target.closest('[data-view]');
+  if(rv) STATE.viewing = rv.dataset.view;
+
+  /* Marking the pending update reviewed flips its row action from the primary
+     "Review" to the secondary "View", and its status from Shared to Reviewed.
+     Only the pending row (index 0) can be marked — the rest already are. */
+  const mr = e.target.closest && e.target.closest('[data-mark-reviewed]');
+  if(mr && (STATE.viewing == null || STATE.viewing === '0')) STATE.reviewed = true;
+
+  const v = e.target.closest && e.target.closest('[data-vis]');
+  if(v){
+    STATE.vis = v.dataset.vis;
+    document.querySelectorAll('[data-vis]').forEach(b=>
+      b.classList.toggle('on', b.dataset.vis === STATE.vis));
+  }
+});
+
+/* ---- RTE toolbar -------------------------------------------------------- */
+/* mousedown + preventDefault, not click: otherwise the button steals focus
+   from the editor and the selection collapses before execCommand runs. */
+document.addEventListener('mousedown', e=>{
+  const b = e.target.closest && e.target.closest('[data-cmd]');
+  if(!b) return;
+  e.preventDefault();
+  const ed = b.closest('.editor') && b.closest('.editor').querySelector('[data-edit]');
+  if(!ed) return;
+  const sel = window.getSelection();
+  if(!sel.anchorNode || !ed.contains(sel.anchorNode)) ed.focus();
+  const cmd = b.dataset.cmd;
+  try{
+    if(cmd === 'createLink'){
+      const url = prompt('Link URL', 'https://');
+      if(!url) return;
+      document.execCommand('createLink', false, url);
+    } else if(cmd === 'formatBlock'){
+      document.execCommand('formatBlock', false, 'blockquote');
+    } else {
+      document.execCommand(cmd, false, null);
+    }
+  }catch(err){ /* execCommand is legacy; degrade quietly */ }
+  EDITS[ed.dataset.edit] = ed.innerHTML;
+  markEmpty(ed);
+  syncToolbar();
+});
+
+function syncToolbar(){
+  document.querySelectorAll('[data-cmd]').forEach(b=>{
+    let on = false;
+    try{ on = document.queryCommandState(b.dataset.cmd); }catch(err){}
+    b.classList.toggle('on', !!on);
+  });
+}
+document.addEventListener('selectionchange', syncToolbar);
+
+function restart(){
+  Object.keys(EDITS).forEach(k=>delete EDITS[k]);  /* pristine, repeatable demo */
+  STATE.mood = null;
+  STATE.vis  = 'private';
+  STATE.submitted = false;
+  STATE.viewing = null;
+  STATE.reviewed = false;
+  go('s1');
+}
+
+function go(id){
+  if(!SCREENS[id]) return;
+  current = id;
+  if(id === 's6') STATE.submitted = true;   /* must be set before render */
+  const s = SCREENS[id];
+  const root = document.getElementById('root');
+  root.innerHTML = s.render();
+  applyEdits(root);
+  const layer = document.getElementById('layer');
+  layer.innerHTML = (s.overlay ? s.overlay() : '') +
+                    (s.toast ? `<div class="toast">${I.check} ${s.toast}</div>` : '');
+  /* Overlays need hydrating too — the review modal reads the same edit-store
+     keys as the draft, and without this it would show the pristine text. */
+  applyEdits(layer);
+  if(s.toast){
+    const t = layer.querySelector('.toast');
+    setTimeout(()=>{ if(t) t.style.transition='opacity .4s'; if(t) t.style.opacity='0'; }, 3400);
+  }
+  window.scrollTo({top:0,behavior:'instant'});
+  renderControls();
+  if(s.after) s.after();
+  history.replaceState(null,'','#'+id);
+}
+
+document.addEventListener('click', e=>{
+  const nav = e.target.closest('[data-nav]');
+  if(!nav) return;
+  /* The scrim carries data-nav so clicking the backdrop dismisses. But a click
+     on a control *inside* the modal resolves to that control first (it's the
+     nearer ancestor), so the only way `nav` is the scrim is a true backdrop
+     click. Guard anyway in case the modal ever gets its own data-nav. */
+  if(nav.hasAttribute('data-scrim') && e.target !== nav) return;
+  e.preventDefault();
+  go(nav.dataset.nav);
+});
+
+document.addEventListener('keydown', e=>{
+  /* Never hijack keys while the user is typing in an editor — otherwise "r"
+     restarts the demo mid-sentence and the arrows jump screens. */
+  if(e.target.isContentEditable || /^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
+  if(e.metaKey || e.ctrlKey || e.altKey) return;
+
+  const i = ORDER.indexOf(current);
+  if(e.key==='ArrowRight' && i<ORDER.length-1) go(ORDER[i+1]);
+  if(e.key==='ArrowLeft'  && i>0)              go(ORDER[i-1]);
+  if(e.key.toLowerCase()==='r') restart();
+  if(e.key.toLowerCase()==='h') document.getElementById('pc').classList.toggle('hidden');
+  if(e.key.toLowerCase()==='o'){ hinting=!hinting; document.body.classList.toggle('hint',hinting); renderControls(); }
+});
+
+function renderControls(){
+  const i = ORDER.indexOf(current);
+  document.getElementById('pc').innerHTML = `
+    <button ${i<=0?'disabled style="opacity:.35"':''} onclick="go(ORDER[${i-1}])" title="Previous (←)">‹</button>
+    <span class="pc-pos">${i+1}/${ORDER.length}</span>
+    <button ${i>=ORDER.length-1?'disabled style="opacity:.35"':''} onclick="go(ORDER[${i+1}])" title="Next (→)">›</button>
+    <span class="pc-name">${SCREENS[current].name}</span>
+    <span class="pc-sep"></span>
+    <button class="${hinting?'on':''}" onclick="hinting=!hinting;document.body.classList.toggle('hint',hinting);renderControls()" title="Show hotspots (O)">Hotspots</button>
+    <button onclick="restart()" title="Restart and clear edits (R)">Restart</button>
+  `;
+}
+
+go(location.hash.replace('#','') || 's1');
+</script>
+</body>
+</html>
